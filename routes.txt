@@ -1,0 +1,9 @@
+route_id,origin,destination,stops,distance_km,duration_min,base_fare
+RT-01,Lahore,Islamabad,"Bhera, Kallar Kahar",375,270,1800
+RT-02,Islamabad,Lahore,"Kallar Kahar, Bhera",375,270,1800
+RT-03,Lahore,Multan,"Sahiwal, Khanewal",340,255,1500
+RT-04,Multan,Lahore,"Khanewal, Sahiwal",340,255,1500
+RT-05,Lahore,Faisalabad,NONE,185,150,900
+RT-06,Islamabad,Peshawar,NONE,190,150,1000
+RT-07,Multan,Karachi,"Sukkur, Hyderabad",880,660,4200
+RT-08,Faisalabad,Islamabad,Pindi Bhattian,320,240,1600

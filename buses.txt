@@ -1,0 +1,8 @@
+bus_no,type,rows,status
+LEA-1021,Economy,11,active
+LEB-2045,Business,10,active
+LEC-3310,Luxury,8,active
+ISB-4417,Economy,11,active
+MNA-5082,Business,10,active
+FSD-6120,Economy,12,inactive
+KHI-7733,Luxury,8,active
